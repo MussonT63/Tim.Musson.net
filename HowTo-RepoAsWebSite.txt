@@ -1,0 +1,8 @@
+dns record:
+	cname  chiefo   mussont63.github.io.
+
+github: ChiefO.KnotOwl.net
+settings / pages (menu on left):
+	deploy from branch
+	main, save
+Custom domain = chiefo.knotowl.net, save
